@@ -201,6 +201,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0268-missing-number) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -227,6 +228,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Counting
