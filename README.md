@@ -83,6 +83,7 @@
 | [0066-plus-one](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0202-happy-number) |
@@ -249,6 +250,7 @@
 | [0045-jump-game-ii](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -397,6 +399,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
