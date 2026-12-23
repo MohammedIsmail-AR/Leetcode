@@ -31,6 +31,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0120-triangle](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -254,6 +255,7 @@
 | [0053-maximum-subarray](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0070-climbing-stairs) |
+| [0120-triangle](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
