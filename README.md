@@ -23,6 +23,7 @@
 | [0055-jump-game](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0073-set-matrix-zeroes) |
@@ -259,6 +260,7 @@
 | [0045-jump-game-ii](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0055-jump-game) |
+| [0064-minimum-path-sum](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0070-climbing-stairs) |
 | [0120-triangle](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -396,6 +398,7 @@
 | [0036-valid-sudoku](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0054-spiral-matrix) |
+| [0064-minimum-path-sum](https://github.com/MohammedIsmail-AR/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0289-game-of-life](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/0289-game-of-life) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/MohammedIsmail-SDE/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
